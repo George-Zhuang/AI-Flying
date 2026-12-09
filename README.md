@@ -136,6 +136,6 @@ An introduction to AI methods for flying agents (birds, UAVs, etc.)
     > "The IOC World Bird List is an open access resource of the international community of ornithologists. Our primary goal is to facilitate worldwide communication in ornithology and conservation based on an up-to-date evolutionary classification of world birds and a set of English names that follow explicit guidelines for spelling and construction." --from [IOC World Bird List](https://www.worldbirdnames.org/new/)
     
 ## 🙏 Acknowledgement
-* The icon is partly supported by [Stable Diffusion](https://stablediffusionweb.com/).
+* The icon is partly supported by [Stable Diffusion](https://yeri.ai/).
 * Part of multi-object tracking section refers to [awesome-multiple-object-tracking](https://github.com/luanshiyinyang/awesome-multiple-object-tracking).
 * The mind map of MOT is supported by [Coggle](https://coggle.it/).
